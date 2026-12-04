@@ -27,6 +27,10 @@
 \cfoot{SESA2031 Structures Lab Report}
 \fancyfoot[r]{\thepage}
 
+\hypersetup{
+  pdftitle={SESA2031 Structures Lab Report},
+  pdfauthor={Nicholas Sexton 37350129}
+}
 
 \begin{document}
 
@@ -36,25 +40,25 @@ Nicholas Sexton (ns4n25)
 \\Student Number: 37350129
 \end{center}
 
-\section{Cross Sections and Geometrical Properties}
+\section{Cross-Sections and Geometrical Properties}
 \label{sec:Cross_sections}
-The two beams used in the experiment are made of Aluminium with nominal Young's and Shear moduli (E,G) of 69 and 25.94 GPa respectively, with cross sections, the centroid position (indicated by $\oplus$) shown in Figure \ref{fig:section}. 
+The two beams used in the experiment are made of Aluminium with nominal Young's and Shear moduli (E,G) of 69 and 25.94 GPa respectively, with cross-sections, the centroid position (indicated by $\oplus$) shown in Figure \ref{fig:section}. 
 The length of both beams is 450mm with a bending load of 300g applied at the free end. 
 \begin{figure}[H]
 	\centering 
 	\includegraphics[width=0.5\textwidth]{../OUT/Section Sketch.pdf}	
-	\caption{Diagram of beam cross sections and centroid locations.}
+	\caption{Diagram of beam cross-sections and centroid locations.}
 	\label{fig:section}
 \end{figure}
 
 \section{Bending Experiment} \label{sec:Bending_Experiment}
 \subsection{Experimental and Analytical Data}
 
-The experimental Mohr's Flexure circles are shown in Figure \ref{fig:Mohrs_Circles}, with the circles properties shown in Table \ref{tab:Circle_Properties}.
-In the experimental set up, the gauges ($\delta_1$,$\delta_2$) are positioned perpendicular to each other and at $45^\circ$ to the reference axis. 
+The experimental Mohr's Flexure circles are shown in Figure \ref{fig:Mohrs_Circles}, with the circles' properties shown in Table \ref{tab:Circle_Properties}.
+In the experimental setup, the gauges ($\delta_1$,$\delta_2$) are positioned perpendicular to each other and at $45^\circ$ to the reference axis. 
 Using trigonometry, the values for vertical and horizontal deflections can be calculated using Equation \ref{eq:deflections}. 
 These values are then normalised using the applied load and a circle is fit to the data using Python\cite{BendingExperimentProcessing}.
-The axes for the Mohr's circles are plotted inverted to make downward deflections positive and ensure calculation of the second moments of area yield positive values. 
+The axes for the Mohr's circles are plotted inverted to make downward deflections positive and ensure calculation of the second moments of area yields positive values. 
 
 
 \begin{table}[h]
@@ -124,7 +128,7 @@ The values of all experimental calculations are shown in Table \ref{tab:Beam_geo
     \footnotesize \textsuperscript{*}Percentage differences are undefined for analytical values of $0^\circ$.
 \end{table}
 
-Analytical values of the principal second moments of area are calculated using Equations \ref{eq:Analytical_rectangle_second_area_moments} and \ref{eq:Analytical_channel_second_area_moments}, where $A$ is the cross sectional area and $c_x$ is the horizontal position of the centroid in relation to the left edge of the web. 
+Analytical values of the principal second moments of area are calculated using Equations \ref{eq:Analytical_rectangle_second_area_moments} and \ref{eq:Analytical_channel_second_area_moments}, where $A$ is the cross-sectional area and $c_x$ is the horizontal position of the centroid in relation to the left edge of the web. 
 These equations are derived from the standard rectangular equations and the parallel axis theorem, and the results are shown in Table \ref{tab:Beam_geometric_properties}.
 \begin{equation}
     I_{x,rectangle} = bd^3/12, \quad I_{y,rectangle} = b^3d/12
@@ -136,24 +140,24 @@ These equations are derived from the standard rectangular equations and the para
 \label{eq:Analytical_channel_second_area_moments}
 \end{equation}
 
-\subsection{Results and conclusions}
+\subsection{Results and Conclusions}
 As shown by the data in Table \ref{tab:Beam_geometric_properties}, the experimental values for the principal second moments of area and axis orientations fit the theoretically expected values reasonably within experimental uncertainties.
 
 The largest discrepancies are observed in the values of second moments of area. 
 A maximum deviation of 13.39\% is seen with the rectangular section, while the channel section much closer matches the theory with a max deviation of -4.49\%. 
-A probable cause for this is uncertainty within the value of the material's Young's modulus, as the value of $69$ Gpa used for analysis is a nominal value and manufacturing tolerances and defects can cause the real value to vary slightly.
+A probable cause for this is uncertainty within the value of the material's Young's modulus, as the value of $69$ GPa used for analysis is a nominal value and manufacturing tolerances and defects can cause the real value to vary slightly.
 
 Additionally, the centres of the Mohr's circles shown in Figure \ref{fig:Mohrs_Circles} are above zero horizontal deflection, which is likely caused by slight deviation of the sensor alignment from the ideal $45^\circ$ and/or friction within the sensors.
 
 The experimental orientations of the principal axes lie very close to the theoretical values, with a maximum percentage and absolute deviation of 0.99\% and $-3.66^\circ$. 
-These values are well within experimental uncertainty, as the markings on the rotating chuck have a non negligible width and a resolution of $22.5^\circ$.
+These values are well within experimental uncertainty, as the markings on the rotating chuck have a measurable width and a resolution of $22.5^\circ$.
 
 
 \section{Torsion Experiment}
 \subsection{Shear Centre}
 
-The plots of the deflections from the torsion experiments are shown in Figure \ref{fig:Torsion_plots}, with lines of best fit calculated using Python\cite{TorsionExperimentProcessing}. 
-In the experimental set up, the reference datum used is the overall horizontal centre for the rectangular beam and the horizontal centre of the web for the channel section, with positive loading position being in the positive x direction as defined by Figure \ref{fig:section}. 
+The plots of the deflections from the torsion experiments are shown in Figure \ref{fig:Torsion_plots}, with the lines of best fit calculated using Python\cite{TorsionExperimentProcessing}. 
+In the experimental setup, the reference datum used is the overall horizontal centre for the rectangular beam and the horizontal centre of the web for the channel section, with positive loading position being in the positive x direction as defined by Figure \ref{fig:section}. 
 The property that loading through the shear centre creates no twist can be used with the plots to determine that the shear centre location can be found at the intersection between the lines of best fit, with the values being displayed in Table \ref{tab:Shear_Centres}.
 
 \begin{figure}[H]
@@ -188,23 +192,23 @@ The property that loading through the shear centre creates no twist can be used 
 
 
 As is evident from visual inspection of Figure \ref{fig:Torsion_plots}, there is a clear deviation from the theoretically expected trends. %"The graphs look like utter shit"
-The channel section deflection data is clipped at 0mmN$^{-1}$ which is likely due to the dial test indicators reaching travel limits. Due to this the data points at 0 deflection are disregarded for the calculation of lines of best fit.
+The channel section deflection data is clipped at 0mmN$^{-1}$ which is likely due to the dial test indicators reaching travel limits. Due to this, the data points at 0 deflection are disregarded for the calculation of lines of best fit.
 In addition to this, there is a large amount of noise in the data leading to poor line fits.
-Relative uncertainties for the line fits are shown in Table \ref{tab:Torsion_line_fit_uncertainties}, with the most notable values being uncertainties of 15.40\% and 38.67\% for the rectangular line fit gradients and 33.32\% for the channel left gauge line fit y intercept.
+Relative uncertainties for the line fits are shown in Table \ref{tab:Torsion_line_fit_uncertainties}, with the most notable values being uncertainties of 15.40\% and 38.67\% for the rectangular line fit gradients and 33.32\% for the channel left gauge line fit y-intercept.
 As 3 of the 8 uncertainties are over 15\%, the following comparisons to the analytical values should be interpreted with caution.
 A possible cause for these large uncertainties is that the small twist angles observed with the rectangular beam mean that experimental uncertainty from the dial resolution is significant.
 In addition, the data clipping observed with the Channel section requires significant extrapolation of the data which creates 
 further uncertainty.
 
 The experimentally derived shear centres for the beams have significant absolute and percentage errors as shown in Table \ref{tab:Shear_Centres}.
-One possible explanation for this is uncertainty within the value of the material shear modulus, as manufacturing defects and tolerances may cause the real value to deviate from the nominal value.
+One possible explanation for this is uncertainty within the value of the material's shear modulus, as manufacturing defects and tolerances may cause the real value to deviate from the nominal value.
 Additionally, another possible cause is large uncertainty within the data derived from the line fits as discussed in the previous paragraph.
 
 \begin{table}[H]
     \centering
     \begin{tabular}{c|cccc}
     \toprule
-       Section & Gradient uncertainty \% & & Y Intercept uncertainty \% & \\
+       Section & Gradient uncertainty \% & & Y-Intercept uncertainty \% & \\
        & Left gauge & Right gauge & Left gauge & Right gauge \\
        \midrule
        Rectangular & 15.40 & 38.67 & 1.26 & 1.52 \\
@@ -218,7 +222,7 @@ This equation is derived from the thin-walled shear flow equation. Analytical ca
 These analytical values are included in Table \ref{tab:Shear_Centres}.
 
 All of this is further observed from the significant absolute and percentage errors in the horizontal shear centre locations shown in Table \ref{tab:Shear_Centres}. 
-As shown in the table, the experimental shear centre for the rectangular beam is located 3.49mm to the right of the horizontal centre, placing it outside of the beams cross section.
+As shown in the table, the experimental shear centre for the rectangular beam is located 3.49mm to the right of the horizontal centre, placing it outside the beam's cross-section.
 This is conflicting with the physical properties of symmetric sections where the shear centre lies directly on the horizontal centre, further demonstrating the high levels of uncertainty found within this experiment.
 
 \begin{equation}
@@ -262,12 +266,12 @@ To calculate the experimental values of twist and torque from the experimental d
     \label{tab:Twist_and_Torque}
 \end{table}
 For an analytical calculation of torsional rigidity, Equation \ref{eq:Torsion_Constant} is used to calculate the torsion constants for the beams, where $\beta$ is the torsion coefficient, $b_i$ being the long edge of the rectangular subsection, and $t_i$ the thin edge of the subsection, which is important to note the deviation from the notation defined in Figure \ref{fig:section}. 
-The equation is derived from Saint-Venant elasticity theory, with the values of $\beta$ being analytically approximated to be $0.229$ for the rectangular beam and $0.308$ for both the web and flanges of the channel beam. These constants are multiplied by the materials shear modulus, defined in Section \ref{sec:Cross_sections}, to get analytical values for torsional rigidity.
+The equation is derived from Saint-Venant elasticity theory, with the values of $\beta$ being analytically approximated to be $0.229$ for the rectangular beam and $0.308$ for both the web and flanges of the channel beam. These constants are multiplied by the material's shear modulus, defined in Section \ref{sec:Cross_sections}, to get analytical values for torsional rigidity.
 All the results of these calculations along with error comparisons with the experimental torsional rigidities shown in Table \ref{tab:Twist_and_Torque} are displayed in Table \ref{tab:Torsion_coefficients}.
 
 Both beams show over 40\% deviation of the experimental torsional rigidities from the analytical values.
 This is likely due to the large uncertainties in the line fits discussed previously cascading through the calculations and compounding with other experimental uncertainties to cause significant deviation of the observed torsion effects from the theoretically predicted values.
-Additionally, manufacturing defects and tolerances within the values for the materials shear modulus and geometric dimensions detailed in Section \ref{sec:Cross_sections} could also be a potential cause for experimental noise.
+Additionally, manufacturing defects and tolerances within the values for the material's shear modulus and geometric dimensions detailed in Section \ref{sec:Cross_sections} could also be a potential cause for experimental noise.
 
 \begin{equation}
     J \approx \sum_{i=1}^{N} \beta_i b_i t_i^3
